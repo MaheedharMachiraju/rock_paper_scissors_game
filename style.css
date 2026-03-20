@@ -1,0 +1,105 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+body{
+  font-family:'Segoe UI',sans-serif;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:#150505;
+  color:white;
+  overflow:hidden;
+  position:relative;
+}
+body::before{
+  content:'';
+  position:absolute;
+  width:350px;
+  height:350px;
+  background:#c62828;
+  border-radius:50%;
+  top:-100px;
+  left:-50px;
+  filter:blur(80px);
+}
+body::after{
+  content:'';
+  position:absolute;
+  width:300px;
+  height:300px;
+  background:#ff5252;
+  border-radius:50%;
+  bottom:-50px;
+  right:-50px;
+  filter:blur(80px);
+}
+.game-container{
+  width:90%;
+  max-width:400px;
+  padding:40px;
+  text-align:center;
+  border-radius:20px;
+  background:rgba(255,255,255,0.08);
+  backdrop-filter:blur(15px);
+  -webkit-backdrop-filter:blur(15px);
+  border:1px solid rgba(255,255,255,0.2);
+  box-shadow:0 8px 30px rgba(0,0,0,0.4);
+}
+.title{
+  font-size:28px;
+  margin-bottom:25px;
+}
+.button-group{
+  display:flex;
+  gap:12px;
+  margin-bottom:30px;
+}
+.move-btn{
+  flex:1;
+  padding:12px;
+  font-size:16px;
+  border-radius:12px;
+  border:1px solid rgba(255,255,255,0.3);
+  background:rgba(255,255,255,0.1);
+  color:white;
+  cursor:pointer;
+}
+.move-btn:hover{
+  background:rgba(255,255,255,0.2);
+  transform:translateY(-2px);
+}
+.status-board{
+  background:rgba(0,0,0,0.3);
+  border-radius:12px;
+  padding:20px;
+  margin-bottom:20px;
+}
+.moves-display{
+  font-size:18px;
+  margin-bottom:8px;
+}
+.result-display{
+  font-size:22px;
+  font-weight:bold;
+  color:#ffeb3b;
+  margin-bottom:10px;
+}
+.score-display{
+  font-size:16px;
+}
+.reset-btn{
+  padding:10px 20px;
+  font-size:16px;
+  font-weight:bold;
+  border:none;
+  border-radius:15px;
+  background:white;
+  color:#b71c1c;
+  cursor:pointer;
+}
+.reset-btn:hover{
+  transform:scale(1.05);
+}
